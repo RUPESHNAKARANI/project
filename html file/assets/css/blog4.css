@@ -1,0 +1,18 @@
+/* .box{
+    width: 500px;
+    height: 100px;
+    background-color: rgb(0, 255, 98);
+    position: sticky;
+    /* position: static; */
+    /* top: 0;} */
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 0, 4);
+    border-radius: 50%;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}

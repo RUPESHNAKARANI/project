@@ -1,0 +1,21 @@
+/* .main{
+    display: block;
+    font-size: 0px;
+}
+.child{
+    display: inline-block;
+    border: 1px solid blue;
+    width: 33.33%;
+    font-size: 14px;
+    box-sizing: border-box;
+    vertical-align: middle;
+} */
+.main {
+    display: flex;
+}
+
+.child {
+    border: 2px solid rgb(255, 55, 0);
+    width: 33.33%;
+
+}
